@@ -21,3 +21,15 @@
 | ------------- | ------------- |
 | [[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Grass/grass_05.png|alt=grass_05]][[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Grass/grass_19.png|alt=grass_19]] | Grass can be cultivated and grown on `Dirt` terrain. By default, it can naturally spread over time to adjacent dirt terrain. |
 | [[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Mars/mars_03.png|alt=mars_03]] | With research it can be directly implanted on `Alien` terrain. Withe further research it can be augmented to spread naturally on Alien terrain. |
+
+## Stone Terrain
+| Image  | Description |
+| ------------- | ------------- |
+| [[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Stone/stone_07.png|alt=stone_07]][[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Stone/stone_02.png|alt=stone_02]] | Stone can be naturally occurring, with optional rock formations. Clearing rock formations takes longer. Mineral formations have a bonus, but take a small hit in mining time. Flat stone can be made on various terrain and buildings built on them have a faster build time.|
+
+## Sand Terrain
+
+| Image  | Description |
+| ------------- | ------------- |
+| [[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Sand/sand_07.png|alt=sand_07]][[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Sand/sand_02.png|alt=sand_02]] | Sand can be naturally occurring. It is considered difficult terrain and costs higher movement per tile. |
+| [[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Sand/sand_06.png|alt=sand_06]][[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Sand/sand_04.png|alt=sand_04]][[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Sand/sand_03.png|alt=sand_03]] | With research sand can be terraformed into `Dirt`, `Stone` or `Grass`. With further research, `Grass` can naturally spread, however it will have a large penalty to time. |
