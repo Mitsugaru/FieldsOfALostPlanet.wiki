@@ -1,0 +1,6 @@
+h2. Alien Terrain
+
+| Image  | Description |
+| ------------- | ------------- |
+| [[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Mars/mars_07.png|alt=mars_07]][[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Mars/mars_02.png|alt=mars_02]] | The standard planetary terrain. Rocky and inhospitable.  |
+| [[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Mars/mars_17.png|alt=mars_17]][[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Mars/mars_18.png|alt=mars_18]][[https://github.com/Mitsugaru/FieldsOfALostPlanet/blob/wiki/Assets/KenneyPacks/hexagon-pack/PNG/Tiles/Terrain/Mars/mars_19.png|alt=mars_19]] | Rock formations. Depending on the formation, requires more time to clear. Must clear all of them in order to turn it into flat terrain for terraforming. |
